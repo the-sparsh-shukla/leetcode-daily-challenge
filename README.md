@@ -8,5 +8,6 @@ Solutions to LeetCode's Daily Challenge, solved in Java. One folder per problem,
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-27 | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | Java | Accepted, 999/999 testcases passed | [2225941344](https://leetcode.com/problems/traffic-signal-color/submissions/2225941344/) |
 | 2026-12-28 | [3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | Java | Accepted, 999/999 testcases passed | [2226271031](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/submissions/2226271031/) |
+| 2026-12-29 | [3530. Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | Java | Accepted, 804/804 testcases passed | [2227035065](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/submissions/2227035065/) |
 
 Daily Challenge fire streak for sparsh-shukla started on 2026-12-27.
